@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fdfdfd;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #1a3c34;
+    color: white;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+.btncontact {
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin: 20px 0;
+}
+
+.hero-text h1 span {
+    color: #e6a53f;
+}
+
+.heroimage img {
+    width: 400px;
+    border-radius: 50px;
+    background: #e6a53f;
+}
+
+.ticker {
+    background: #e6a53f;
+    padding: 15px 0;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #1a3c34;
+}
+
+.services {
+    padding: 50px 8%;
+}
+
+.servicesheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+}
+
+.services-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.servicecard {
+    background: #f4f4f4;
+    padding: 30px;
+    border-radius: 15px;
+    flex: 1;
+    text-align: left;
+}
+
+.about {
+    background: #1a3c34;
+    color: white;
+    padding: 80px 8%;
+}
+
+.aboutcontainer {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.aboutcontent h2 {
+    font-size: 60px;
+    color: #e6a53f;
+    margin: 10px 0;
+}
+
+.stats {
+    display: flex;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.btndownload {
+    background: #e6a53f;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+}
+.favtools {
+    text-align: center;
+
+}
+.exploringtools {
+    text-align: center;
+    color: #e6a53f;
+}
+.bmd {
+    text-align: center;
+}
